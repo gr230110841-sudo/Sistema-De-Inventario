@@ -49,7 +49,6 @@ java -cp "target/classes;%USERPROFILE%/.m2/repository/com/mysql/mysql-connector-
 
 ## Evidencias de funcionamiento
 
-> **Nota:** Para que las imágenes se visualicen correctamente en tu repositorio (GitHub/GitLab), guarda las capturas dentro de una carpeta llamada `docs/` en la raíz del proyecto con los nombres indicados abajo.
 
 ### Visualización general de inventario (Sucursal Autlán)
 
@@ -59,7 +58,7 @@ Pantalla principal mostrando el listado completo de productos registrados en la 
 
 ### Búsqueda y filtrado de productos
 
-Funcionamiento del filtro de búsqueda en tiempo real por nombre dentro de la sucursal seleccionada (ejemplo filtrando por la palabra "plato" en Autlán, mostrando únicamente los 2 registros coincidentes).
+Funcionamiento del filtro de búsqueda en tiempo real por nombre dentro de la sucursal seleccionada (ejemplo filtrando por la palabra "plato" en Autlán, mostrando únicamente los registros coincidentes).
 
 ![Búsqueda y filtrado de productos](docs/busqueda-productos.png)
 
