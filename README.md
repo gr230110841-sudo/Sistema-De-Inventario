@@ -68,6 +68,12 @@ Conexión independiente a la base de datos `u3_base_grullo`, selección de un ar
 
 ![Cambio de sucursal y edición de productos - El Grullo](docs/edicion-grullo.png)
 
+### Vista general de todos los productos en las sucursales
+
+Pantalla mostrando el listado completo de productos registrados en ambas bases de datos.
+
+![Vista de todas las sucursales](docs/todas-sucursales.png)
+
 ## Conclusión
 
 La implementación de este sistema demuestra la eficacia de integrar Java Swing con MySQL mediante JDBC para resolver necesidades reales de gestión multisucursal. La separación de esquemas (`u3_base_autlan` y `u3_base_grullo`) asegura que las operaciones de inventario y ventas de cada ubicación permanezcan aisladas y organizadas, mientras que la verificación automática de estructuras al inicio facilita el despliegue y mantenimiento del software.
